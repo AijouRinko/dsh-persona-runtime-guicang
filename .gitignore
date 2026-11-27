@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.db
+*.db-shm
+*.db-wal
+*.bak
+*.tmp-*
+*.tgz
+测试/验收/旧库快照.json

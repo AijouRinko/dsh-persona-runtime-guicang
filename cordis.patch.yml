@@ -1,0 +1,9 @@
+# dsh-guizang bundle 补丁层。
+#
+# 安装后由 package.json 的 dsh.bundle.patch 自动生效。
+# profile 自己的补丁可按 id 覆盖这里的 config。
+- insert:
+    - id: guizang
+      name: '@local/dsh-guizang'
+      config:
+        enabled: true
